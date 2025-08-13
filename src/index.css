@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  cursor: url('https://cdn.chatandbuild.com/users/688ac7db9963427649f6554b/footprints-hd-1754003450322-754451011.png') 16 16, auto;
+}
+
+* {
+  cursor: url('https://cdn.chatandbuild.com/users/688ac7db9963427649f6554b/footprints-hd-1754003450322-754451011.png') 16 16, auto;
+}
+
+/* Specific cursor states for interactive elements */
+button, a, [role="button"], input[type="submit"], input[type="button"] {
+  cursor: url('https://cdn.chatandbuild.com/users/688ac7db9963427649f6554b/footprints-hd-1754003450322-754451011.png') 16 16, pointer;
+}
+
+input, textarea, select {
+  cursor: url('https://cdn.chatandbuild.com/users/688ac7db9963427649f6554b/footprints-hd-1754003450322-754451011.png') 16 16, text;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.text-shadow {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.text-shadow-lg {
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+}
+
+.font-lato {
+  font-family: 'Lato', sans-serif;
+}
+
+/* Custom cursor class for specific elements that need the footprints cursor */
+.footprints-cursor {
+  cursor: url('https://cdn.chatandbuild.com/users/688ac7db9963427649f6554b/footprints-hd-1754003450322-754451011.png') 16 16, auto;
+}
+
+.footprints-cursor:hover {
+  cursor: url('https://cdn.chatandbuild.com/users/688ac7db9963427649f6554b/footprints-hd-1754003450322-754451011.png') 16 16, pointer;
+}
